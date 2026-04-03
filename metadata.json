@@ -1,0 +1,7 @@
+{
+  "name": "MagicStudio AI",
+  "description": "A cinematic video transformation app inspired by Rahul's journey from magic to creativity.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
